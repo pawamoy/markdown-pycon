@@ -99,7 +99,7 @@ class Highlighter(Highlight):
         self._css_class = config.pop("css_class", "highlight")
         super().__init__(**{name: opt for name, opt in config.items() if name in self._highlight_config_keys})
 
-    def highlight(  # ty:ignore[invalid-method-override]
+    def highlight(  # ty:ignore[incompatible-method-override]
         self,
         src: str,
         language: str | None = None,
